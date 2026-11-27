@@ -1,0 +1,2 @@
+mode,draws_per_neighbor,event,event_threshold,base_hits,neighbor_hits,epsilon,confidence,p_neighbor_lower,p_base_upper,delta_lower,true_delta
+cloned_per_bin_rng,20000,output[0]-output[1]>base_count[0]-base_count[1]+0.5,-0.5,0,20000,1.0,0.95,0.9998155730360381,0.00018442696396189925,0.9993142485712225,1.0

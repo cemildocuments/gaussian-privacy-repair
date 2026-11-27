@@ -1,0 +1,35 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it using these metadata."
+type: software
+title: "Auditing and Repairing Gaussian Privacy"
+version: 1.1.0
+date-released: 2026-11-27
+license: MIT
+authors:
+  - family-names: Chen
+    given-names: Lei
+    orcid: "https://orcid.org/0000-0002-3919-8056"
+    affiliation: "School of Computing, Georgia Southern University"
+  - family-names: Yavas
+    given-names: Cemil Emre
+    orcid: "https://orcid.org/0009-0006-9552-1731"
+    email: "cemil@fairesresearch.org"
+    affiliation: "School of Computing, Georgia Southern University"
+  - family-names: Mead
+    given-names: Nancy R.
+    orcid: "https://orcid.org/0000-0002-2919-086X"
+    affiliation: "Software and Societal Systems Department, Carnegie Mellon University"
+abstract: >-
+  Reproducible experiments for finite-sample privacy auditing and isotropic
+  noise repair of additive Gaussian mechanisms with unknown covariance.
+  Includes finite-sample-valid confidence bounds, scalar and direction-norm
+  repairs, concentration and finite-Wishart covariance references, fixed
+  confidence-adjusted hybrids, randomized geometry and coverage studies,
+  numerical regression tests, and recorded trial-level results.
+keywords:
+  - differential privacy
+  - Gaussian mechanism
+  - privacy auditing
+  - covariance
+  - finite-sample inference
+  - reproducibility

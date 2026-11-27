@@ -1,0 +1,22 @@
+{
+  "review_main": {
+    "trials": 48000,
+    "rows": 432000,
+    "seconds": 52.44526300000143
+  },
+  "review_rotated": {
+    "trials": 3600,
+    "rows": 28800,
+    "seconds": 5.2178298750004615
+  },
+  "review_allocation": {
+    "trials": 12800,
+    "rows": 64000,
+    "seconds": 10.217555249997531
+  },
+  "review_repair_coverage": {
+    "trials": 18000,
+    "rows": 18000,
+    "seconds": 3.389884666001308
+  }
+}

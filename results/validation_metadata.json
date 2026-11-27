@@ -1,0 +1,10 @@
+{
+  "validation": {
+    "trials": 48000,
+    "seconds": 31.17503616600152
+  },
+  "alpha": {
+    "trials": 25600,
+    "seconds": 17.31407458299509
+  }
+}

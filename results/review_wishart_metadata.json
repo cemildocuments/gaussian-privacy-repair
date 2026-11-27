@@ -1,0 +1,6 @@
+{
+  "trials": 48000,
+  "seconds": 25.45369891700102,
+  "workers": 10,
+  "quantile_source": "wishart_quantiles.csv"
+}

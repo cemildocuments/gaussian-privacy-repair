@@ -1,0 +1,29 @@
+{
+  "started_utc": "2026-11-27T13:49:52Z",
+  "workers": 10,
+  "numpy": "1.26.3",
+  "python": "3.12.1",
+  "platform": "Darwin",
+  "arguments": {
+    "workers": 10,
+    "repetitions": 500,
+    "coverage_repetitions": 2000,
+    "output": "results",
+    "suite": "all"
+  },
+  "main": {
+    "trials": 48000,
+    "seconds": 28.863694833999034,
+    "rows": 288000
+  },
+  "coverage": {
+    "trials": 54000,
+    "seconds": 9.548765957995784,
+    "rows": 54000
+  },
+  "misspec": {
+    "trials": 9000,
+    "seconds": 2.5204237080033636,
+    "rows": 9000
+  }
+}

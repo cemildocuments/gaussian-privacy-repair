@@ -1,0 +1,6 @@
+{
+  "validation_trials": 48000,
+  "hybrid_unsafe": 0,
+  "plugin_unsafe": 4410,
+  "zero_event_one_sided_upper": 6.24091415009076e-05
+}

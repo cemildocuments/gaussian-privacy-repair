@@ -1,0 +1,10 @@
+mode,n,trials,certifies,mean_zero_rows
+dependent_reruns,128,1000,0,0.0
+dependent_reruns,512,1000,0,0.0
+dependent_reruns,2048,1000,261,0.0
+gaussian,128,1000,262,0.0
+gaussian,512,1000,1000,0.0
+gaussian,2048,1000,1000,0.0
+spike_mixture,128,1000,243,1.225
+spike_mixture,512,1000,1000,5.028
+spike_mixture,2048,1000,1000,20.453

@@ -1,0 +1,72 @@
+{
+  "inner_delta": 9.000009000009e-06,
+  "trial_counts": {
+    "main": 48000,
+    "rotated": 3600,
+    "allocation": 12800,
+    "repair_coverage": 18000
+  },
+  "main_hybrid_unsafe": 0,
+  "rotated_hybrid_unsafe": 0,
+  "main_plugin_unsafe": 4348,
+  "pooled_repair_coverage": {
+    "d": "pooled",
+    "n": "pooled",
+    "trials": 18000,
+    "failures": 861,
+    "rate": 0.04783333333333333,
+    "ci95_low": 0.044761125596448646,
+    "ci95_high": 0.05105265229958768,
+    "nominal": 0.05,
+    "binomial_pvalue": 0.1879113984334528
+  },
+  "hybrid_spectral_percent_reductions": {
+    "all": {
+      "128": 11.982621761950229,
+      "512": 15.485847401614915,
+      "2048": 8.660098109194326
+    },
+    "controls": {
+      "128": 36.5765961325006,
+      "512": 64.93628465973488,
+      "2048": 63.224841695188715
+    },
+    "faults": {
+      "128": 3.982481887584044,
+      "512": 3.7817938754797,
+      "2048": 2.0249370858956506
+    }
+  },
+  "norm_hybrid_vs_old_hybrid_percent_reductions": {
+    "all": {
+      "128": 0.24122644990647313,
+      "512": 0.0007962746364942319,
+      "2048": 0.0
+    },
+    "controls": {
+      "128": 0.1324940972536215,
+      "512": 0.008206957018663807,
+      "2048": 0.0
+    },
+    "faults": {
+      "128": 0.2645584532703915,
+      "512": 0.00015704043824227298,
+      "2048": 0.0
+    }
+  },
+  "rotated_overall": {
+    "norm_aware_mean": 0.8246608172431522,
+    "global_scalar_mean": 0.8428333205638736,
+    "hybrid_mean": 0.7511186800800354,
+    "spectral_mean": 0.7853986983437069,
+    "old_hybrid_mean": 0.7588656704964545,
+    "norm_aware_reduction_percent": 2.156120656046634,
+    "hybrid_spectral_reduction_percent": 4.364664511917726
+  },
+  "service": {
+    "calibration_trials": 1200,
+    "deployment_draws": 6000000,
+    "unsafe_count": 0,
+    "mean_mse_ratio": 1.0003616328386216
+  }
+}
